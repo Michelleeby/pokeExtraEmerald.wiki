@@ -3,3 +3,4 @@
 * [Item Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/item_expansion)
 * [Pokemon Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/pokemon_expansion)
 * [Pokedex Plus](https://github.com/TheXaman/pokeemerald/tree/tx_pokedexPlus_hgss)
+* [Free Saveblock](https://github.com/ghoulslash/pokeemerald/tree/free_saveblock)
