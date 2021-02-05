@@ -8,6 +8,7 @@
 * [Gen 6 EXP Share](https://github.com/LOuroboros/pokeemerald/tree/gen6_exp_share)
 * [Nature Colored Stats](https://github.com/DizzyEggg/pokeemerald/tree/nature_color)
 * [Repeated Field Medicine Use](https://github.com/ghoulslash/pokeemerald/tree/field-medicine)
+* [Overworld 1HP Poison Survival](https://github.com/LOuroboros/pokeemerald/tree/ow_1hp_psn_survival)
 
 ## Simple Modifications
 * [Show IV/EV in Pokemon Summary Screen](https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77)
