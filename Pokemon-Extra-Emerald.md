@@ -17,3 +17,4 @@
 * [LGPE Style Bonus Premier Balls](https://github.com/pret/pokeemerald/wiki/LGPE-Style-Bonus-Premier-Balls)
 * [Wrap Summary Screen](https://www.pokecommunity.com/showpost.php?p=10060875&postcount=27)
 * [Show Type Effectiveness in Battle](https://www.pokecommunity.com/showpost.php?p=10167016&postcount=83)
+* [Trainer Class Based Poké Balls](https://github.com/pret/pokeemerald/wiki/Trainer-Class-Based-Pok%C3%A9-Balls)
