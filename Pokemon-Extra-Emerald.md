@@ -5,3 +5,4 @@
 * [Pokedex Plus](https://github.com/TheXaman/pokeemerald/tree/tx_pokedexPlus_hgss)
 * [Free Saveblock](https://github.com/ghoulslash/pokeemerald/tree/free_saveblock)
 * [Dexnav](https://github.com/ghoulslash/pokeemerald/tree/dexnav)
+* [Gen 6 EXP Share](https://github.com/LOuroboros/pokeemerald/tree/gen6_exp_share)
