@@ -13,3 +13,4 @@
 * [Infinite TMs](https://github.com/pret/pokeemerald/wiki/Infinite-TM-usage)
 * [Prompt for Repel](https://github.com/pret/pokeemerald/wiki/Prompt-for-reusing-Repels)
 * [Allow Running Indoors](https://github.com/pret/pokeemerald/wiki/Allow-running-indoors)
+* [LGPE Style Bonus Premier Balls](https://github.com/pret/pokeemerald/wiki/LGPE-Style-Bonus-Premier-Balls)
