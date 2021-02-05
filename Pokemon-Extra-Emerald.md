@@ -6,3 +6,4 @@
 * [Free Saveblock](https://github.com/ghoulslash/pokeemerald/tree/free_saveblock)
 * [Dexnav](https://github.com/ghoulslash/pokeemerald/tree/dexnav)
 * [Gen 6 EXP Share](https://github.com/LOuroboros/pokeemerald/tree/gen6_exp_share)
+* [Nature Colored Stats](https://github.com/DizzyEggg/pokeemerald/tree/nature_color)
