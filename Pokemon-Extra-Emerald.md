@@ -10,3 +10,4 @@
 
 ## Simple Modifications
 * [Show IV/EV in Pokemon Summary Screen](https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77)
+* [Infinite TMs](https://github.com/pret/pokeemerald/wiki/Infinite-TM-usage)
