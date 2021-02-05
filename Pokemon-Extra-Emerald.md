@@ -1,4 +1,4 @@
-## Included Branches
+## Merged Branches
 * [Battle Engine](https://github.com/rh-hideout/pokeemerald-expansion/tree/battle_engine)
 * [Item Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/item_expansion)
 * [Pokemon Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/pokemon_expansion)
@@ -7,3 +7,6 @@
 * [Dexnav](https://github.com/ghoulslash/pokeemerald/tree/dexnav)
 * [Gen 6 EXP Share](https://github.com/LOuroboros/pokeemerald/tree/gen6_exp_share)
 * [Nature Colored Stats](https://github.com/DizzyEggg/pokeemerald/tree/nature_color)
+
+## Simple Modifications
+* [Show IV/EV in Pokemon Summary Screen](https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77)
