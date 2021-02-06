@@ -22,3 +22,4 @@
 * [Fast Surfing Toggle](https://www.pokecommunity.com/showpost.php?p=10137446&postcount=59)
 * [Dynamic Overworld Palettes](https://github.com/Demonheadge/pokeemerald/commit/8c67c3d57373f598b275040761f9d20d95213be1)
 * [Day/Night Cycle Ported from TriHard/CrystalDust](https://github.com/pret/pokeemerald/commit/bb8976f549a56403d22659e5be3a713f1be640c0)
+* [Edit Default Start Configs](https://www.pokecommunity.com/showpost.php?p=9967853&postcount=5)
