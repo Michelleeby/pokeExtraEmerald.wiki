@@ -25,3 +25,4 @@
 * [Edit Default Start Configs](https://www.pokecommunity.com/showpost.php?p=9967853&postcount=5)
 * [Change Time Based Evolution Times](https://github.com/pret/pokeemerald/wiki/Change-Time-Based-Evolution-Times)
 * [Alter HM Move Behavior](https://github.com/Michelleeby/pokeExtraEmerald/commit/33a9e3200260f3f797c41affdd82e64e85a5cd03)
+* [Receive National Dex with PokeDex](https://github.com/Michelleeby/pokeExtraEmerald/commit/803437ead0f22e23114b43a3b5657a3b8240c844)
