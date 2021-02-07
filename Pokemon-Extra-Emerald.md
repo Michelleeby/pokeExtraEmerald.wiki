@@ -24,3 +24,4 @@
 * [Day/Night Cycle Ported from TriHard/CrystalDust](https://github.com/pret/pokeemerald/commit/bb8976f549a56403d22659e5be3a713f1be640c0)
 * [Edit Default Start Configs](https://www.pokecommunity.com/showpost.php?p=9967853&postcount=5)
 * [Change Time Based Evolution Times](https://github.com/pret/pokeemerald/wiki/Change-Time-Based-Evolution-Times)
+* [Alter HM Move Behavior](https://github.com/Michelleeby/pokeExtraEmerald/commit/33a9e3200260f3f797c41affdd82e64e85a5cd03)
