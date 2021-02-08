@@ -1,6 +1,6 @@
 ## About Pokemon Decompilation Projects
 
-Pokemon Decompilation Projects, like the [Decompilation of Pokemon Emerald](https://github.com/pret/pokeemerald), use a [C compiler](https://github.com/pret/agbcc) to build a ROM from the decompiled source. At its core, this repository is a Decompilation of [Pokemon Emerald](https://datomatic.no-intro.org/index.php?page=show_record&s=23&n=1961). With many changes made to the decompiled source, this repository builds a ROM with modern Pokemon features. Please see these [resources]() for help getting started. 
+Pokemon Decompilation Projects, like the [Decompilation of Pokemon Emerald](https://github.com/pret/pokeemerald), use a [C compiler](https://github.com/pret/agbcc) to build a ROM from the decompiled source. At its core, this repository is a Decompilation of [Pokemon Emerald](https://datomatic.no-intro.org/index.php?page=show_record&s=23&n=1961). With many changes made to the decompiled source, this repository builds a ROM with modern Pokemon features. Please see these [resources](https://github.com/Michelleeby/pokeExtraEmerald/wiki/Pokemon-Decompilation-Project-Resources) for help getting started. 
 
 ## About the Different Branches
 
