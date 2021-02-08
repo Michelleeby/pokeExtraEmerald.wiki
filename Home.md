@@ -1,1 +1,3 @@
-Welcome to the pokeExtraEmerald wiki!
+## Contents
+* [About this Repository]()
+* [Pokemon Decompilation Project Resources]()
