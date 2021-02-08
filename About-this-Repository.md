@@ -1,3 +1,6 @@
+
+At its core this repository is a [Decompilation of Pokemon Emerald](https://github.com/pret/pokeemerald). Using a [C compiler](https://github.com/pret/agbcc) it builds a modified version of [Pokemon Emerald](https://datomatic.no-intro.org/index.php?page=show_record&s=23&n=1961). 
+
 ## About the Different Branches
 
 The [main branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/main) includes the merged branches and manual file modifications listed below. While many changes have been made, the main branch does not edit what Pokemon appear on each map or in each trainer's team. 
