@@ -1,9 +1,12 @@
-## About this Repository
+## About the Different Branches
+
 The [main branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/main) includes the merged branches and manual file modifications listed below. While many changes have been made, the main branch does not edit what Pokemon appear on each map or in each trainer's team. 
 
 In addition to the features added to the main branch, the [repopulate branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/repopulate) houses the changes made to each map's wild encounters and each trainer's Pokemon.
 
-## Merged Branches
+## Added Features
+
+### Merged Branches
 * [Battle Engine](https://github.com/rh-hideout/pokeemerald-expansion/tree/battle_engine)
 * [Item Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/item_expansion)
 * [Pokemon Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/pokemon_expansion)
@@ -15,7 +18,7 @@ In addition to the features added to the main branch, the [repopulate branch](ht
 * [Repeated Field Medicine Use](https://github.com/ghoulslash/pokeemerald/tree/field-medicine)
 * [Overworld 1HP Poison Survival](https://github.com/LOuroboros/pokeemerald/tree/ow_1hp_psn_survival)
 
-## Manual Modifications
+### Manual Modifications
 * [Show IV/EV in Pokemon Summary Screen](https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77)
 * [Infinite TMs](https://github.com/pret/pokeemerald/wiki/Infinite-TM-usage)
 * [Prompt for Repel](https://github.com/pret/pokeemerald/wiki/Prompt-for-reusing-Repels)
