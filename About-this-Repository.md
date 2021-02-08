@@ -1,9 +1,10 @@
+## About Pokemon Decompilation Projects
 
-At its core this repository is a [Decompilation of Pokemon Emerald](https://github.com/pret/pokeemerald). Using a [C compiler](https://github.com/pret/agbcc) it builds a modified version of [Pokemon Emerald](https://datomatic.no-intro.org/index.php?page=show_record&s=23&n=1961). 
+Pokemon Decompilation Projects, like the [Decompilation of Pokemon Emerald](https://github.com/pret/pokeemerald), use a [C compiler](https://github.com/pret/agbcc) to build a ROM from the decompiled source. At its core, this repository is a Decompilation of [Pokemon Emerald](https://datomatic.no-intro.org/index.php?page=show_record&s=23&n=1961). With many changes made to the decompiled source, this repository builds a ROM with modern Pokemon features. Please see [Setting Up the Build Environment]() for help getting started. 
 
 ## About the Different Branches
 
-The [main branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/main) includes the merged branches and manual file modifications listed below. While many changes have been made, the main branch does not edit what Pokemon appear on each map or in each trainer's team. 
+The [main branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/main) includes the merged branches and manual file modifications listed below. While many changes have been made, the main branch does not edit what Pokemon appear on each map or trainer's team.
 
 In addition to the features added to the main branch, the [repopulate branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/repopulate) houses the changes made to each map's wild encounters and each trainer's Pokemon.
 
