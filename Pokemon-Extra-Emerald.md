@@ -1,3 +1,8 @@
+## About this Repository
+The [main branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/main) includes the merged branches and manual file modifications listed below. While many changes have been made, the main branch does not edit what Pokemon appear on each map or in each trainer's team. 
+
+In addition to the features added to the main branch, the [repopulate branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/repopulate) houses the changes made to each map's wild encounters and each trainer's Pokemon.
+
 ## Merged Branches
 * [Battle Engine](https://github.com/rh-hideout/pokeemerald-expansion/tree/battle_engine)
 * [Item Expansion](https://github.com/rh-hideout/pokeemerald-expansion/tree/item_expansion)
