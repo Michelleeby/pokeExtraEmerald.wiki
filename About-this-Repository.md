@@ -23,6 +23,7 @@ In addition to the features added to the main branch, the [repopulate branch](ht
 * [Overworld 1HP Poison Survival](https://github.com/LOuroboros/pokeemerald/tree/ow_1hp_psn_survival)
 * [Remove Pokemon Data Encryption](https://github.com/ghoulslash/pokeemerald/tree/rm_mon_data_encryption)
 * [Nature Mints](https://github.com/ghoulslash/pokeemerald/tree/mints)
+* [Scrolling Multichoices in Scripts](https://github.com/DizzyEggg/pokeemerald/tree/script_multichoice)
 
 ### Manual Modifications
 * [Show IV/EV in Pokemon Summary Screen](https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77)
