@@ -12,15 +12,7 @@
 * [Tutorial: How to Build the Pokemon Decomps Using Cygwin 64bit](https://www.pokecommunity.com/showthread.php?t=426921)
 * [Cywin Install Instructions](https://cygwin.com/install.html)
 
-## Using this Repository
 
-First, add this repository as a remote.
-
-`git add remote michelleeby https://github.com/Michelleeby/pokeExtraEmerald`
-
-Then pull the desired branch.
-
-`git pull michelleeby <branch>`
 
 
 
