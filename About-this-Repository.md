@@ -24,6 +24,7 @@ In addition to the features added to the main branch, the [repopulate branch](ht
 * [Remove Pokemon Data Encryption](https://github.com/ghoulslash/pokeemerald/tree/rm_mon_data_encryption)
 * [Nature Mints](https://github.com/ghoulslash/pokeemerald/tree/mints)
 * [Scrolling Multichoices in Scripts](https://github.com/DizzyEggg/pokeemerald/tree/script_multichoice)
+* [Improved Editing Trainer Parties](https://github.com/surskitty/pokeemerald/tree/trainer_control)
 
 ### Manual Modifications
 * [Show IV/EV in Pokemon Summary Screen](https://www.pokecommunity.com/showpost.php?p=10161688&postcount=77)
