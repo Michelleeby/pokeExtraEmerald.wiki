@@ -44,3 +44,4 @@ In addition to the features added to the main branch, the [repopulate branch](ht
 * [Receive National Dex with PokeDex](https://github.com/Michelleeby/pokeExtraEmerald/commit/803437ead0f22e23114b43a3b5657a3b8240c844)
 * [Day/Night Influenced Wild Encounters](https://github.com/Michelleeby/pokeExtraEmerald/commit/5a523b23e6f8dbcd70946b7e407456440c61dbaa)
 * [Expanded Bag Pockets](https://github.com/Michelleeby/pokeExtraEmerald/commit/91c698033986be665526fe2589e9f1ccbefc9ca3)
+* [Modified 'Nature Mints'](https://github.com/Michelleeby/pokeExtraEmerald/commit/d38c2f0b5a9ac61c368f115673504316d2198f15)
