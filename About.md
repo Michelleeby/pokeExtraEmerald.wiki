@@ -10,6 +10,8 @@ In addition to the features added to the main branch, the [repopulate branch](ht
 
 ### Testing
 
+The [testing branch]() houses major changes/bug fixes before they are pushed to main, and later repopulate.
+
 ## Changes to Source
 
 ### Merged Branches
