@@ -10,7 +10,7 @@ In addition to the features added to the main branch, the [repopulate branch](ht
 
 ### Testing
 
-The [testing branch]() houses major changes/bug fixes before they are pushed to the main or to the repopulate branch.
+The [testing branch](https://github.com/Michelleeby/pokeExtraEmerald/tree/testing) houses major changes/bug fixes before they are pushed to the main or to the repopulate branch.
 
 ## Changes to Source
 
