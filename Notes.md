@@ -1,18 +1,48 @@
-## Modify ['Nature Mints'](https://github.com/ghoulslash/pokeemerald/tree/mints) to Change Personality Value
+## Modify ['Nature Mints'](https://github.com/ghoulslash/pokeemerald/tree/mints) to Re-roll Personality Value
 
-### Goals
+### Add Re-Roll Functionality
 
-* Keep the Pokemon's 
-  * gender, 
-  * ability, 
-  * and shininess constant.
-* While changing the personality value directly to guarantee desired nature.
+Declare Re-Roll Personality function in 'party_menu.h'.
+```c
+u32 ReRoll_Personality(int nature, struct Pokemon *mon, u16 species)
+```
 
-***
+Add Re-Roll Personality Function to 'party_menu.c'.
 
-### Get Desired Nature with New Personality Value
+```c
 
-Suppose `T` equals the total number of natures, and that a Pokemon's nature, `n`, is an integer between `[0, T)`. Given that a Pokemon's nature is linked to its personality `p`, such that `p % T` yields `n`, to find a value of `p` for a given `n`, where `p > T`, then `pT + n` is a personality value that yields nature `n`, or rather `(pT + n) % T = n`.
+u32 ReRoll_Personality(int nature, struct Pokemon *mon, u16 species)
+{
+   u32 otId = GetMonData(mon, MON_DATA_OT_ID);
+   bool8 shininess = IsMonShiny(mon);
+   u8 gender = GetMonGender(mon);
+   u32 shinyValue;
+   u32 p;
+
+   if (shininess) {
+   do
+   {
+       p = Random32();
+       shinyValue = HIHALF(otId) ^ LOHALF(otId) ^ HIHALF(p) ^ LOHALF(p);
+   } while ( (nature != GetNatureFromPersonality(p)) || (gender != GetGenderFromSpeciesAndPersonality(species, p)) || (shinyValue >= SHINY_ODDS)  );
+   } else {
+       do
+       {
+           p = Random32();
+       } while ((nature != GetNatureFromPersonality(p)) || (gender != GetGenderFromSpeciesAndPersonality(species, p)));
+
+   }
+
+    return p;
+}
+
+```
+
+### Remove Hidden Nature Functionality
+
+
+
+
 
 
 
