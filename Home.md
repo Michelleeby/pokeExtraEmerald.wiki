@@ -1,4 +1,4 @@
 ## Contents
 * [About](https://github.com/Michelleeby/pokeExtraEmerald/wiki/About)
 * [Links](https://github.com/Michelleeby/pokeExtraEmerald/wiki/Links)
-* [Notes]()
+* [Notes](https://github.com/Michelleeby/pokeExtraEmerald/wiki/Notes)
