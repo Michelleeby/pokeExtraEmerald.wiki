@@ -32,12 +32,11 @@ u32 ReRoll_Personality(int nature, struct Pokemon *mon, u16 species)
         {
             p = Random32();
         } while ( (nature != GetNatureFromPersonality(p)) 
-                || (gender != GetGenderFromSpeciesAndPersonality(species, p)));
+               || (gender != GetGenderFromSpeciesAndPersonality(species, p)));
    }
 
     return p;
 }
-
 ```
 
 ### Remove Hidden Nature Functionality
