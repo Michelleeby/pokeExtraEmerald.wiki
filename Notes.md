@@ -20,17 +20,19 @@ u32 ReRoll_Personality(int nature, struct Pokemon *mon, u16 species)
    u32 p;
 
    if (shininess) {
-   do
-   {
-       p = Random32();
-       shinyValue = HIHALF(otId) ^ LOHALF(otId) ^ HIHALF(p) ^ LOHALF(p);
-   } while ( (nature != GetNatureFromPersonality(p)) || (gender != GetGenderFromSpeciesAndPersonality(species, p)) || (shinyValue >= SHINY_ODDS)  );
+        do
+        {
+            p = Random32();
+            shinyValue = HIHALF(otId) ^ LOHALF(otId) ^ HIHALF(p) ^ LOHALF(p);
+        } while ( (nature != GetNatureFromPersonality(p)) 
+               || (gender != GetGenderFromSpeciesAndPersonality(species, p)) 
+               || (shinyValue >= SHINY_ODDS)  );
    } else {
-       do
-       {
-           p = Random32();
-       } while ((nature != GetNatureFromPersonality(p)) || (gender != GetGenderFromSpeciesAndPersonality(species, p)));
-
+        do
+        {
+            p = Random32();
+        } while ( (nature != GetNatureFromPersonality(p)) 
+                || (gender != GetGenderFromSpeciesAndPersonality(species, p)));
    }
 
     return p;
