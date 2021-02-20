@@ -2,37 +2,73 @@
 
 ### Remove Hidden Nature Functionality
 
-'include/constants/pokemon.h'
+#### 'include/constants/pokemon.h'
 
 ```diff
 - #define MON_DATA_HIDDEN_NATURE     89
 - #define HIDDEN_NATURE_NONE      26  // 25 natures. not 0xFF to conserve bits
 ```
 
-'include/pokemon.h'
+#### 'include/pokemon.h'
+
+##### struct PokemonSubstruct0
 
 ```diff
 - u8 hiddenNature:5;  // 25 natures
 ```
+
+#### 'src/pokemon.c'
+
+##### void CreateBoxMon
+
 ```diff
-- u8 GetNature(struct Pokemon *mon, bool32 checkHidden);
-+ u8 GetNature(struct Pokemon *mon);
+- value = HIDDEN_NATURE_NONE;
+- SetBoxMonData(boxMon, MON_DATA_HIDDEN_NATURE, &value);
+```
+
+##### u32 GetBoxMonData
+```diff
+- case MON_DATA_HIDDEN_NATURE:
+-     retVal = substruct0->hiddenNature;
+-     break;
+```
+
+##### void SetBoxMonData
+```diff
+- case MON_DATA_HIDDEN_NATURE:
+-     SET8(substruct0->hiddenNature);
+-     break;
+```
+
+##### u8 *UseStatIncreaseItem
+```diff
+- if (!checkHidden || GetMonData(mon, MON_DATA_HIDDEN_NATURE, 0) == HIDDEN_NATURE_NONE)
+-     return GetNatureFromPersonality(GetMonData(mon, MON_DATA_PERSONALITY, 0));
+- else
+-     return GetMonData(mon, MON_DATA_HIDDEN_NATURE, 0);
++ return GetMonData(mon, MON_DATA_PERSONALITY, 0) % NUM_NATURES;
+}
 ```
 
 
 
+- 'src/battle_dome.c'
+- 'src/battle_interface.c'
+- 'src/field_specials.c'
+
+
 ### Add Re-Roll Functionality
+
+Declare Re-Roll Personality function in 'party_menu.h'.
+```c
+u32 ReRoll_Personality(int nature, struct Pokemon *mon, u16 species)
+```
 
 Add to the include list of 'party_menu.c'
 
 ```c
 #include "random.h"
 #include "constants/pokemon.h"
-```
-
-Declare Re-Roll Personality function in 'party_menu.h'.
-```c
-u32 ReRoll_Personality(int nature, struct Pokemon *mon, u16 species)
 ```
 
 Add Re-Roll Personality Function to 'party_menu.c'.
